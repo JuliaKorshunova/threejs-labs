@@ -86,43 +86,43 @@ window.onload = function () {
         var textureYellow = new THREE.Texture();      // желтая текстура
 
         // загрузка текстур из файлов
-        loader.load('image/texture4.jpg', function (image) {
+        loader.load('../image/train/texture4.jpg', function (image) {
             textureDerevo.image = image;
             textureDerevo.needsUpdate = true; // отмечаем, что текстуру нужно обновить
             textureDerevo.anisotropy = 12; // улучшение качества под углом
         });
 
-        loader.load('image/texture2.jpg', function (image) {
+        loader.load('../image/train/texture2.jpg', function (image) {
             textureRed.image = image;
             textureRed.needsUpdate = true;
             textureRed.anisotropy = 12;
         });
 
-        loader.load('image/texture5.jpg', function (image) {
+        loader.load('../image/train/texture5.jpg', function (image) {
             texturePink.image = image;
             texturePink.needsUpdate = true;
             texturePink.anisotropy = 12;
         });
 
-        loader.load('image/texture3.jpg', function (image) {
+        loader.load('../image/train/texture3.jpg', function (image) {
             textureGreen.image = image;
             textureGreen.needsUpdate = true;
             textureGreen.anisotropy = 12;
         });
 
-        loader.load('image/texture7.jpg', function (image) {
+        loader.load('../image/train/texture7.jpg', function (image) {
             textureGray.image = image;
             textureGray.needsUpdate = true;
             textureGray.anisotropy = 12;
         });
 
-        loader.load('image/texture6.jpg', function (image) {
+        loader.load('../image/train/texture6.jpg', function (image) {
             textureBlue.image = image;
             textureBlue.needsUpdate = true;
             textureBlue.anisotropy = 12;
         });
 
-        loader.load('image/texture1.jpg', function (image) {
+        loader.load('../image/train/texture1.jpg', function (image) {
             textureYellow.image = image;
             textureYellow.needsUpdate = true;
             textureYellow.anisotropy = 12;
@@ -135,7 +135,7 @@ window.onload = function () {
         var objLoader = new THREE.OBJLoader();
 
         // загрузка модели поезда
-        objLoader.load('model/toyTrain.obj', function (object) {
+        objLoader.load('../model/toyTrain.obj', function (object) {
             console.log("загружается модель:", object);
 
             // проходим по всем дочерним элементам модели

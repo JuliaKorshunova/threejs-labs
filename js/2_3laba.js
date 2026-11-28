@@ -41,7 +41,7 @@ window.onload = function () {
     // солнце
     var geo_sun = new THREE.SphereGeometry(2300, 80, 80);
     var sun_loader = new THREE.TextureLoader();
-    var sun_texture = sun_loader.load('sun2.jpg')
+    var sun_texture = sun_loader.load('../image/planets/sun2.jpg')
     sun_texture.anisotropy = 16;
     var mat_sun = new THREE.MeshPhongMaterial({ map: sun_texture, emissive: 0xff5500 });
     var mesh_sun = new THREE.Mesh(geo_sun, mat_sun);
@@ -50,7 +50,7 @@ window.onload = function () {
     // меркурий
     var geo_mercury = new THREE.SphereGeometry(60, 20, 20);
     var mercury_loader = new THREE.TextureLoader();
-    var mercury_texture = mercury_loader.load('mercury.jpg');
+    var mercury_texture = mercury_loader.load('../image/planets/mercury.jpg');
     mercury_texture.anisotropy = 16;
     var mat_mercury = new THREE.MeshPhongMaterial({ map: mercury_texture })
     var mesh_mercury = new THREE.Mesh(geo_mercury, mat_mercury);
@@ -60,7 +60,7 @@ window.onload = function () {
     // венера
     var geo_venus = new THREE.SphereGeometry(90, 20, 20);
     var venus_loader = new THREE.TextureLoader();
-    var venus_texture = venus_loader.load('venus.jpg');
+    var venus_texture = venus_loader.load('../image/planets/venus.jpg');
     venus_texture.anisotropy = 16;
     var mat_venus = new THREE.MeshPhongMaterial({ map: venus_texture });
     var mesh_venus = new THREE.Mesh(geo_venus, mat_venus);
@@ -70,7 +70,7 @@ window.onload = function () {
     // земля
     var geo_earth = new THREE.SphereGeometry(100, 40, 40);
     var earth_loader = new THREE.TextureLoader();
-    var earth_texture = earth_loader.load('earth.jpg');
+    var earth_texture = earth_loader.load('../image/planets/earth.jpg');
     earth_texture.anisotropy = 16;
     var mat_earth = new THREE.MeshPhongMaterial({ map: earth_texture });
     var mesh_earth = new THREE.Mesh(geo_earth, mat_earth);
@@ -80,7 +80,7 @@ window.onload = function () {
     // марс
     var geo_mars = new THREE.SphereGeometry(80, 20, 20);
     var mars_loader = new THREE.TextureLoader();
-    var mars_texture = mars_loader.load('mars.jpg');
+    var mars_texture = mars_loader.load('../image/planets/mars.jpg');
     mars_texture.anisotropy = 16;
     var mat_mars = new THREE.MeshPhongMaterial({ map: mars_texture });
     var mesh_mars = new THREE.Mesh(geo_mars, mat_mars);
@@ -90,7 +90,7 @@ window.onload = function () {
     // юпитер
     var geo_jupiter = new THREE.SphereGeometry(350, 20, 20);
     var jupiter_loader = new THREE.TextureLoader();
-    var jupiter_texture = jupiter_loader.load('jupiter.jpg');
+    var jupiter_texture = jupiter_loader.load('../image/planets/jupiter.jpg');
     jupiter_texture.anisotropy = 16;
     var mat_jupiter = new THREE.MeshPhongMaterial({ map: jupiter_texture });
     var mesh_jupiter = new THREE.Mesh(geo_jupiter, mat_jupiter);
@@ -100,7 +100,7 @@ window.onload = function () {
     // сатурн
     var geo_saturn = new THREE.SphereGeometry(230, 20, 20);
     var saturn_loader = new THREE.TextureLoader();
-    var saturn_texture = saturn_loader.load('saturn.jpg');
+    var saturn_texture = saturn_loader.load('../image/planets/saturn.jpg');
     saturn_texture.anisotropy = 16;
     var mat_saturn = new THREE.MeshPhongMaterial({ map: saturn_texture });
     var mesh_saturn = new THREE.Mesh(geo_saturn, mat_saturn);
@@ -110,7 +110,7 @@ window.onload = function () {
     // уран
     var geo_uranus = new THREE.SphereGeometry(150, 30, 30);
     var uranus_loader = new THREE.TextureLoader();
-    var uranus_texture = uranus_loader.load('uranus.jpg');
+    var uranus_texture = uranus_loader.load('../image/planets/uranus.jpg');
     uranus_texture.anisotropy = 16;
     var mat_uranus = new THREE.MeshPhongMaterial({ map: uranus_texture });
     var mesh_uranus = new THREE.Mesh(geo_uranus, mat_uranus);
@@ -120,7 +120,7 @@ window.onload = function () {
     // нептун
     var geo_neptune = new THREE.SphereGeometry(140, 30, 30);
     var neptune_loader = new THREE.TextureLoader();
-    var neptune_texture = neptune_loader.load('neptune.jpg');
+    var neptune_texture = neptune_loader.load('../image/planets/neptune.jpg');
     neptune_texture.anisotropy = 16;
     var mat_neptune = new THREE.MeshPhongMaterial({ map: neptune_texture });
     var mesh_neptune = new THREE.Mesh(geo_neptune, mat_neptune);
@@ -130,7 +130,7 @@ window.onload = function () {
     // плутон
     var geo_pluto = new THREE.SphereGeometry(40, 16, 16);
     var pluto_loader = new THREE.TextureLoader();
-    var pluto_texture = pluto_loader.load('pluto.jpg');
+    var pluto_texture = pluto_loader.load('../image/planets/pluto.jpg');
     pluto_texture.anisotropy = 16;
     var mat_pluto = new THREE.MeshPhongMaterial({ map: pluto_texture });
     var mesh_pluto = new THREE.Mesh(geo_pluto, mat_pluto);
