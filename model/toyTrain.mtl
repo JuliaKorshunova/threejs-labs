@@ -1,0 +1,95 @@
+# Blender 4.0.0 MTL File: 'None'
+# www.blender.org
+
+newmtl Fabric
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/Fabric036_2K_Color.png
+map_Ns C:/Fabric036_2K_Roughness.png
+
+newmtl Material.001
+Ka 1.000000 1.000000 1.000000
+Kd 0.116970 0.332451 0.637597
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Ns C:/josimar.cardoso/Desktop/3D Blender/textures/wood_planks_dirt_rough_2k.jpg
+map_Bump -bm 0.500000 C:/josimar.cardoso/Desktop/3D Blender/textures/wood_planks_dirt_nor_gl_2k.exr
+
+newmtl Material.002
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/josimar.cardoso/Desktop/3D Blender/textures/wood_planks_dirt_diff_2k.jpg
+map_Ns C:/josimar.cardoso/Desktop/3D Blender/textures/wood_planks_dirt_rough_2k.jpg
+map_Bump -bm 1.000000 C:/josimar.cardoso/Desktop/3D Blender/textures/wood_planks_dirt_nor_gl_2k.exr
+
+newmtl Raw_Wood_Plank
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Raw_Wood_Plank.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.658374 0.651405 0.527115
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Raw_Wood_Plank.002
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.401977 0.623960 0.799103
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Raw_Wood_Plank.003
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.116970 0.332451 0.637597
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl carinha
+Ns 709.839478
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Kd C:/image_63deea2c-5478-4104-896c-baf842474a8e_1445x.png
+
+newmtl corpo
+Ns 271.711823
+Ka 1.000000 1.000000 1.000000
+Kd 0.320107 0.499573 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Bump -bm 1.500000 C:/josimar.cardoso/Desktop/3D Blender/textures/wood_planks_dirt_nor_gl_2k.exr
